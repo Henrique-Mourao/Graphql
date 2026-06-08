@@ -1,0 +1,21 @@
+# Auto detect text files and normalize to LF in the repo
+* text=auto
+
+# Force LF for source files and common metadata files
+*.ts text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.gql text eol=lf
+*.graphql text eol=lf
+*.md text eol=lf
+package.json text eol=lf
+package-lock.json text eol=lf
+
+# Declare binary files to avoid CRLF/LF conversions
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.gz binary
